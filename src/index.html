@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agenda de Contatos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Agenda de Contatos</h1>
+    <form id="form-contato">
+      <input id="campo-nome" type="text" placeholder="Nome completo" autocomplete="name" required>
+      <input id="campo-telefone" type="tel" placeholder="Telefone" autocomplete="tel">
+      <button id="botao-adicionar" class="botao-principal" type="submit">Adicionar</button>
+    </form>
+  </header>
+
+  <main>
+    <h2>Contatos cadastrados</h2>
+    <ul id="lista" class="lista"></ul>
+  </main>
+
+  <p id="mensagem" class="mensagem" role="status"></p>
+
+  <footer class="rodape">
+    <span id="status" class="status"></span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
